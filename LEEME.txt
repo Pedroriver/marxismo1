@@ -1,0 +1,10 @@
+PRINCIPIOS DE MARXISMO — CÓDIGO DEL ARTEFACTO
+
+1. Deja index.html, estilo.css, script.js y portada.webp en la misma carpeta, sin renombrarlos.
+2. Abre index.html con doble clic.
+3. La portada es portada.webp; si la mueves o la renombras, no se verá.
+
+Para cambiar el diseño:
+- El título, el autor y los temas están en index.html.
+- Los colores están al principio de estilo.css.
+- Para agregar un tema, copia una sección completa en index.html y agrega su enlace en el menú Temas y en el índice.
