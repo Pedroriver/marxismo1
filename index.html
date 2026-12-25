@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Principios de marxismo: apuntes de Pedro Rivera sobre materialismo histórico, base y superestructura, división del trabajo, dialéctica y conocimiento.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Principios de marxismo — Pedro Rivera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,800;1,6..72,400;1,6..72,600&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body id="top">
+<div id="progreso" aria-hidden="true"></div>
+
+<div class="barra">
+  <div class="barra-in">
+    <a class="marca" href="#top">Principios de <b>&nbsp;marxismo</b></a>
+    <div class="menu-wrap">
+      <button type="button" class="btn" id="btn-temas" aria-expanded="false" aria-controls="lista-apuntes">Temas ▾</button>
+      <ul class="submenu" id="lista-apuntes">
+        <li><a href="#materialismo-historico"><span class="n">01</span>Materialismo histórico</a></li>
+        <li><a href="#base-y-superestructura"><span class="n">02</span>Base y superestructura</a></li>
+        <li><a href="#division-del-trabajo"><span class="n">03</span>División del trabajo</a></li>
+        <li><a href="#ahistoricismo"><span class="n">04</span>Ahistoricismo</a></li>
+        <li><a href="#unidad-material-del-mundo"><span class="n">05</span>La unidad material del mundo</a></li>
+        <li><a href="#leyes-de-la-dialectica"><span class="n">06</span>Las leyes de la dialéctica</a></li>
+        <li><a href="#conocimiento-del-mundo"><span class="n">07</span>Conocimiento del mundo</a></li>
+        <li><a href="#verdad-cientifica"><span class="n">08</span>La verdad científica</a></li>
+      </ul>
+    </div>
+    <form class="buscador" id="form-buscar" role="search">
+      <input type="search" id="buscar" placeholder="Buscar en los apuntes…" aria-label="Buscar en los apuntes">
+      <span id="resultado-busqueda" aria-live="polite"></span>
+    </form>
+    <button type="button" class="btn" id="btn-menos" aria-label="Letra más pequeña">A−</button>
+    <button type="button" class="btn" id="btn-mas" aria-label="Letra más grande">A+</button>
+    <button type="button" class="btn" id="btn-tema" aria-label="Cambiar modo oscuro o claro">☾ Oscuro</button>
+  </div>
+</div>
+
+<header class="portada" id="inicio">
+  <div class="portada-grid">
+    <div>
+      <p class="etiqueta">Introducción a Marx · Apuntes de estudio</p>
+      <h1>Principios de <span class="rojo">marxismo</span></h1>
+      <p class="autor">por <strong>Pedro Rivera</strong></p>
+      <p class="bienvenida"><strong>¡Bienvenido!</strong> Aquí se encuentran las principales ideas sobre el marxismo.</p>
+      <p class="pendiente">(apuntes de libretas.)</p>
+      <div class="datos">
+        <span class="dato"><b>8</b> temas</span>
+        <span class="dato">Materialismo histórico</span>
+        <span class="dato">Dialéctica</span>
+        <span class="dato">Conocimiento</span>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <img src="portada.webp" alt="Ilustración de una libreta de apuntes abierta, con engranajes, espigas de trigo, una fábrica, el sol naciente y una bandera roja" width="1920" height="1200">
+      <figcaption>La libreta, el trabajo y el amanecer: estudiar para comprender el mundo.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main id="contenido">
+  <nav class="indice" aria-label="Índice de temas">
+    <h2>Índice de temas</h2>
+    <ol>
+      <li><a href="#materialismo-historico"><span class="n">01</span><span class="t">Materialismo histórico</span><span class="d">La sociedad como parte del mundo material, con hombres dotados de voluntad y conciencia.</span></a></li>
+      <li><a href="#base-y-superestructura"><span class="n">02</span><span class="t">Base y superestructura</span><span class="d">Las relaciones económicas como cimiento de las instituciones e ideas.</span></a></li>
+      <li><a href="#division-del-trabajo"><span class="n">03</span><span class="t">División del trabajo</span><span class="d">El excedente, la propiedad privada y el origen de las clases sociales.</span></a></li>
+      <li><a href="#ahistoricismo"><span class="n">04</span><span class="t">Ahistoricismo</span><span class="d">Crítica a buscar la moral fuera del hombre histórico y social.</span></a></li>
+      <li><a href="#unidad-material-del-mundo"><span class="n">05</span><span class="t">La unidad material del mundo</span><span class="d">Toda la diversidad del mundo como estados distintos de la materia.</span></a></li>
+      <li><a href="#leyes-de-la-dialectica"><span class="n">06</span><span class="t">Las leyes de la dialéctica</span><span class="d">Causa y efecto, necesidad y casualidad, y el determinismo.</span></a></li>
+      <li><a href="#conocimiento-del-mundo"><span class="n">07</span><span class="t">Conocimiento del mundo</span><span class="d">Conocer como proceso infinito de aproximación al objeto.</span></a></li>
+      <li><a href="#verdad-cientifica"><span class="n">08</span><span class="t">La verdad científica</span><span class="d">Penetrar en la esencia de los fenómenos, más allá de la superficie.</span></a></li>
+    </ol>
+  </nav>
+
+  <section id="materialismo-historico" class="escrito">
+    <p class="num">Tema 01</p>
+    <h2>Materialismo histórico</h2>
+    <div class="idea"><b>Idea central</b>La sociedad es parte del mundo material, pero en ella actúan hombres con voluntad y conciencia, no fuerzas ciegas como en la naturaleza.</div>
+    <p>La sociedad humana es parte del mundo material único que nos rodea; de ahí que las leyes y categorías del materialismo dialéctico tengan también vigencia en ella. Sin embargo, representa un campo específico y cualitativamente distinto de la naturaleza. Esto hace que dichas leyes y categorías se presenten bajo una forma propia y exclusiva de la sociedad.</p>
+    <p>Pues bien: para comprender el desarrollo de la sociedad hay que conocer la forma específica, es decir, la forma social de manifestarse el materialismo dialéctico.</p>
+    <p>Una de las características más importantes del desarrollo de la sociedad, a diferencia de la naturaleza, es que en ella actúan hombres dotados de voluntad y de conciencia, a diferencia de las fuerzas ciegas e inconscientes de la naturaleza.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="base-y-superestructura" class="escrito">
+    <p class="num">Tema 02</p>
+    <h2>Base y superestructura</h2>
+    <div class="idea"><b>Idea central</b>Las relaciones económicas forman la base de la sociedad; sobre ella se levanta la superestructura: el Estado, el derecho, la moral, el arte, la filosofía y la religión.</div>
+    <p>La base de la sociedad comprende el conjunto de las relaciones económicas entre los hombres en el proceso de producción material y reproducción de su vida. Entre ellas figuran, ante todo, las formas de propiedad sobre los medios de producción.</p>
+    <p>Las relaciones de producción entre los hombres forman la base económica de la sociedad y son materiales: existen objetivamente, al margen e independientemente, en el proceso de la producción material, directamente bajo el influjo del desarrollo de las fuerzas productivas. Las relaciones económicas son la forma en que se desenvuelven las fuerzas productivas, determinadas por estas; pero a su vez ellas mismas determinan toda la superestructura.</p>
+    <blockquote>
+      «La estructura económica de la sociedad en cada momento de la historia —escribe Engels— es el cimiento real sobre el que se erige luego, en última instancia, todo el edificio de las instituciones jurídicas, políticas, religiosas, etcétera».
+      <footer>— Engels, citado en los apuntes</footer>
+    </blockquote>
+    <p>En cada período histórico, la superestructura social es la forma ideológica, política y jurídica que reviste el contenido económico de la vida social. Forman la superestructura de la sociedad las concepciones sociales y las instituciones que les corresponden: el Estado, el derecho, los partidos políticos, las ideas políticas, la moral, el arte, la filosofía, la religión, la Iglesia, etcétera.</p>
+    <p>Estos fenómenos sociales tienen los siguientes rasgos comunes: se rigen sobre la base del régimen económico de la sociedad, están condicionados por este régimen y son productos y reflejos suyos, lo que explica que los consideremos como un sistema único de fenómenos sociales vinculados entre sí y sujetos a determinadas leyes generales del desarrollo. Cada uno de estos fenómenos tiene sus leyes específicas de desarrollo y goza de una relativa autonomía, dentro de la dependencia general que guardan todos con relación a la base.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="division-del-trabajo" class="escrito">
+    <p class="num">Tema 03</p>
+    <h2>División del trabajo</h2>
+    <div class="idea"><b>Idea central</b>Solo con el excedente de producción y la propiedad privada sobre los medios de producción pudo la sociedad dividirse en clases.</div>
+    <p>Mientras no se creara el excedente de producción, como resultado del incremento de la productividad del trabajo, no podían aparecer las clases sociales. Solo con el excedente de producción apareció la posibilidad de que la sociedad se dividiera en clases.</p>
+    <p>La causa directa de la división de la sociedad en clases antagónicas fue la aparición de la propiedad privada sobre los medios de producción. El desarrollo de las fuerzas productivas condujo a la división social del trabajo y al intercambio de productos; pero con la división del trabajo y con el intercambio de productos se desarrolló la propiedad privada sobre los medios de producción.</p>
+    <p>Gracias a la creación de instrumentos de trabajo más perfectos —al pasarse, por ejemplo, de los instrumentos de piedra a los de metal—, el trabajo en común dejó de ser una necesidad desde el punto de vista económico y comenzó a ser más ventajosa la producción de las familias aisladas, que empezaban a tener una economía propia y a cambiar los productos de su trabajo.</p>
+    <p>A medida que la propiedad comunal sobre los medios de producción dejaba paso a la propiedad privada, iba ahondándose la desigualdad económica entre las tribus y familias aisladas. Se destacó una aristocracia gentilicia de ancianos, caudillos militares, sacerdotes y otras personas que, dentro de la sociedad gentilicia, desempeñaban los cargos públicos; se enriquecieron y fueron apoderándose de parte de la propiedad comunal, al mismo tiempo que sojuzgaban a los miembros arruinados de la comunidad.</p>
+    <p>El enriquecimiento de la nobleza gentilicia se aceleró al hacerse más frecuentes los choques entre las distintas comunidades: las guerras se volvieron una ocupación constante, y el caudillo militar y sus huestes empezaron a considerar que la guerra y la expoliación eran ocupaciones más honrosas que el trabajo. El escritor Tácito, que describió en el siglo primero la vida de los antiguos germanos, decía, refiriéndose a los soldados, que <em>les atrae más fácilmente pelear con el enemigo y recibir heridas, que labrar la tierra y levantar la cosecha. Aún más: creen que es muestra de indolencia y pusilanimidad adquirir con sudor lo que se puede obtener con la sangre</em>.</p>
+    <p>En esas condiciones se iban ahondando, dentro de la sociedad, la desigualdad en la posesión de bienes y la diferencia de clases.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="ahistoricismo" class="escrito">
+    <p class="num">Tema 04</p>
+    <h2>Ahistoricismo</h2>
+    <div class="idea"><b>Idea central</b>El ahistoricismo busca el origen de la moral fuera del hombre concreto: en Dios o en la naturaleza, y no en el hombre como ser histórico y social.</div>
+    <p>El ahistoricismo tiene como origen o fuente de la moral a Dios. Las normas morales derivan aquí de una potencia sobrehumana, cuyos mandamientos constituyen los principios y normas morales fundamentales. Las raíces morales no estarían, pues, en el hombre mismo, sino fuera y por encima de él.</p>
+    <p>Según esta postura, la naturaleza es el origen o fuente de la moral: la conducta humana moral no sería sino un aspecto de la conducta natural biológica. Las cualidades morales —ayuda mutua, disciplina, solidaridad, etcétera— tendrían su origen en los instintos y, por ello, podrían encontrarse no solo en lo que hay en el hombre de ser natural y biológico, sino incluso en los animales. Darwin llegaría a afirmar que los animales conocen casi todos los sentimientos morales de los hombres: amor, felicidad, lealtad.</p>
+    <p>El hombre del que aquí se habla es un ser dotado de una esencia eterna e inmutable, inherente a todos los individuos, cualesquiera que sean las vicisitudes históricas o la situación social. De este modo de ser, que permanece y dura a lo largo de los cambios históricos y sociales, se formaría la moral. Este idealismo busca la moral fuera del hombre concreto y real, es decir, del hombre como ser histórico y social.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="unidad-material-del-mundo" class="escrito">
+    <p class="num">Tema 05</p>
+    <h2>La unidad material del mundo</h2>
+    <div class="idea"><b>Idea central</b>En la infinita variedad del mundo hay una unidad: todo son estados distintos de la materia.</div>
+    <p>El mundo nos ofrece un cuadro de la gran variedad que lo anima: la naturaleza inorgánica y la orgánica, los fenómenos físicos y los procesos químicos, los fenómenos en el mundo de las plantas y de los animales, la vida social. La ciencia y la filosofía materialista revelan que en esta variedad hay una unidad: toda la diversidad infinita de procesos y fenómenos que tienen lugar en el mundo son estados distintos de la materia, diversas propiedades y manifestaciones de la misma.</p>
+    <blockquote>
+      «La unidad real del mundo está en su materialidad», dice Engels.
+      <footer>— Engels, citado en los apuntes</footer>
+    </blockquote>
+    <p>La unidad del mundo está en que la conciencia pertenece al mismo medio material que nos rodea y no a ningún otro del más allá; la unidad es una propiedad específica de la materia.</p>
+    <p>La convicción de la unidad material del mundo apareció y se robusteció en lucha contra la doctrina de la Iglesia, que divide al mundo en dos: el nuestro y el del más allá; en lucha con el dualismo, que separa el espíritu y el cuerpo, la conciencia y la materia; y también en lucha con el idealismo filosófico, para el que la unidad del mundo es producto de la conciencia, del espíritu.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="leyes-de-la-dialectica" class="escrito">
+    <p class="num">Tema 06</p>
+    <h2>Las leyes de la dialéctica</h2>
+    <div class="idea"><b>Idea central</b>Los fenómenos están relacionados entre sí: no hay fenómeno sin causa, y conocer la ley que lo rige permite anunciar el curso de su desarrollo.</div>
+    <h3>Causa y efecto</h3>
+    <p>El mundo que rodea al hombre ofrece un cuadro de fenómenos de la índole más variada. Las observaciones más simples nos dicen que esos fenómenos están relacionados entre sí por nexos más o menos estables: en el mundo se observa una determinada constancia y regularidad.</p>
+    <p>La forma más conocida de relación, que se encuentra siempre y en todos los sitios, es la de causa y efecto, o relación de causalidad. De ordinario se denomina causa de cualquier fenómeno a aquello que originó su existencia. La relación causal tiene un carácter universal, que se extiende a todos los fenómenos de la naturaleza y de la sociedad, simples y complejos. No hay ni puede haber fenómenos sin causa: cualquier fenómeno necesita de una causa que lo origine. El estudio de los nexos causales es misión primordial de la ciencia: para explicar cualquier fenómeno hay que buscar su causa.</p>
+    <p>La causa y el efecto se encuentran subordinados a la relación más amplia: la interacción. La naturaleza es un conjunto único en el que todas sus partes, de una manera o de otra, se hallan vinculadas entre sí. La causa y el efecto truecan su lugar: el efecto se vuelve causa, y la causa, efecto.</p>
+    <h3>Necesidad y casualidad</h3>
+    <p>La necesidad en la naturaleza y la sociedad se revela de la manera más completa en las leyes. Al admitir la necesidad en la aparición y desarrollo de los fenómenos, se presupone que dichos fenómenos se hallan sujetos a determinadas leyes.</p>
+    <p>Entre la gran variedad de fenómenos de la naturaleza y de la sociedad humana, los hay que no se desprenden necesariamente del desarrollo de una cosa concreta o de una serie dada de fenómenos: puede ocurrir y puede no llegar a producirse; pueden suceder de una forma o pueden suceder de otra. Son los fenómenos casuales.</p>
+    <h3>El determinismo y la ciencia moderna</h3>
+    <p>La admisión del carácter objetivo de la concatenación universal, de la subordinación causal de los fenómenos y del imperio de la necesidad en la naturaleza y en la sociedad, constituye el principio del determinismo, que siempre defendieron los materialistas.</p>
+    <p>El determinismo es el principio fundamental de todo pensamiento genuinamente científico, pues solo conociendo la causa de un fenómeno podemos explicar científicamente su origen; solo conociendo la ley que rige los fenómenos podemos anunciar el curso que seguirán en su desarrollo.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="conocimiento-del-mundo" class="escrito">
+    <p class="num">Tema 07</p>
+    <h2>Conocimiento del mundo</h2>
+    <div class="idea"><b>Idea central</b>El conocimiento es una eterna e infinita aproximación del pensamiento al objeto: cada verdad descubierta abre nuevos horizontes.</div>
+    <p>El conocimiento humano en su conjunto es un proceso en desarrollo que se prolonga indefinidamente. El mundo objetivo que rodea al hombre cambia y se desarrolla sin cesar; eternamente da origen a una infinidad de formas nuevas. Por muy lejos que penetre el conocimiento en los espacios del universo, tendrá ante sí un campo inagotable de investigación para el descubrimiento de nuevas leyes y el estudio de vínculos universales aún más esenciales y profundos.</p>
+    <p>Pero ninguna de las ciencias que el hombre conoce ha revelado aún todos los fenómenos y leyes específicos, ni los revelará jamás por completo, atendiendo al carácter infinito de la naturaleza.</p>
+    <blockquote>
+      «Conocer el mundo hasta el fin —decía Engels— significa el milagro de la infinitud sometido a cómputo: de la misma manera que no podemos contar la serie infinita de números, tampoco se puede llegar hasta el fin del conocimiento de toda la naturaleza».
+      <footer>— Engels, citado en los apuntes</footer>
+    </blockquote>
+    <p>Cada verdad descubierta abre ante los hombres nuevos horizontes, da origen a nuevos problemas e impulsa a profundizar aún más en el objeto del conocimiento y a perfeccionar lo que ya se sabe. El conocimiento es una eterna e infinita aproximación del pensamiento al objeto.</p>
+    <p>El reflejo de la naturaleza en el pensamiento del hombre no hay que comprenderlo como algo muerto, abstracto, sin movimiento y sin contradicciones, sino como un proceso eterno de movimiento, aparición y resolución de contradicciones.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section id="verdad-cientifica" class="escrito">
+    <p class="num">Tema 08</p>
+    <h2>La verdad científica</h2>
+    <div class="idea"><b>Idea central</b>La verdad no está en la superficie: conocer es penetrar en la esencia misma de los fenómenos.</div>
+    <p>La verdad científica no está en la superficie; no se le puede ver con la misma facilidad con la que vemos este árbol o esta mesa. Más aún: el lado exterior de las cosas, que es fácil revelar, deforma con frecuencia su aspecto interior, que es el más esencial.</p>
+    <p>Por supuesto, no es siempre el aspecto exterior de las cosas lo que nos induce al error; pero cuando se trata de los complejos fenómenos naturales o de la sociedad, no puede uno limitarse al conocimiento del lado solamente superficial de las cosas. El problema del conocimiento es penetrar en la esencia misma de estos fenómenos, rechazando todo lo que deforma la imagen real.</p>
+    <p>El conocimiento tiene que hacernos entender las leyes de la naturaleza y de la sociedad, y las leyes solo pueden conocerse alcanzando la esencia de las cosas, revelando en los fenómenos su aspecto interior intrínseco.</p>
+    <a href="#top" class="btn-volver">↑ Volver al inicio</a>
+  </section>
+
+  <section class="codigo" data-no-export>
+    <h2>Código de esta página</h2>
+    <p>El mismo diseño, separado en tres archivos para que lo guardes y lo modifiques: <strong>index.html</strong>, <strong>estilo.css</strong> y <strong>script.js</strong>. Deja también la imagen <strong>portada.webp</strong> junto a ellos, porque el index la busca con ese nombre.</p>
+    <div class="pestanas" role="tablist" aria-label="Archivos de código">
+      <button type="button" class="pestana" role="tab" data-archivo="index.html" aria-selected="true">index.html</button>
+      <button type="button" class="pestana" role="tab" data-archivo="estilo.css" aria-selected="false">estilo.css</button>
+      <button type="button" class="pestana" role="tab" data-archivo="script.js" aria-selected="false">script.js</button>
+    </div>
+    <div class="acciones-codigo">
+      <button type="button" class="btn" id="btn-copiar">Copiar código</button>
+      <button type="button" class="btn" id="btn-descargar">Descargar archivo</button>
+      <span id="aviso-codigo" aria-live="polite" style="font-family:var(--sans);align-self:center;color:var(--suave)"></span>
+    </div>
+    <pre><code id="vista-codigo"></code></pre>
+    <ul class="guia">
+      <li>Para cambiar el título grande o tus textos: edita <strong>index.html</strong>.</li>
+      <li>Para cambiar colores: en <strong>estilo.css</strong>, arriba, están <strong>--acento</strong> (rojo principal), <strong>--fondo</strong> y <strong>--fs</strong> (tamaño de letra).</li>
+      <li>El buscador, el modo oscuro, los botones A− / A+ y el menú Temas están en <strong>script.js</strong>.</li>
+      <li>Para agregar un tema nuevo: copia una sección <strong>&lt;section class="escrito"&gt;</strong> completa, cámbiale el <strong>id</strong> y el título, y agrega su enlace en el menú y en el índice.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© Prepárate para más contenido.</p>
+  <p><a href="https://pedroriver.github.io/mi-primera-pagina-web/" target="_blank" rel="noopener">Mi primera página web</a></p>
+  <p>&copy; <span id="anio"></span> Fernando Narváez. Todos los textos son de mi autoría.</p>
+</footer>
+
+<button type="button" id="btn-arriba" aria-label="Volver arriba">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
